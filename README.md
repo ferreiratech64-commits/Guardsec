@@ -42,7 +42,7 @@ Utilizarei um exemplo ao pedir sugestão ao agente sobre um servidor Windows que
 
 ## EPÍLOGO
 
-O  Guardsec é um ótimo assistente tanto para profissionais já consolidados no mercado, quanto para estudantes que estão entrnado agora na área.
+O  Guardsec é um ótimo assistente tanto para profissionais já consolidados no mercado, quanto para estudantes que estão entrando agora na área da cibersegurança.
 
 Está é a primeira versão, irei incrementá-lo cada vez mais.
 
