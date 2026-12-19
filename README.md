@@ -35,11 +35,17 @@ Primeiro, iniciamos o agente via Hermes, no terminal do VSCODE, com o comando he
 
 <img width="1073" height="851" alt="Captura de tela 2026-12-19 065135" src="https://github.com/user-attachments/assets/3252490a-6700-4a54-9595-792355107c4c" />
 
-Utilizarei um exemplo ao pedir sugestão ao agente sobre um servidor Windows na que está exposto na internet.
+Utilizarei um exemplo ao pedir sugestão ao agente sobre um servidor Windows que está exposto na internet.
 
 <img width="1087" height="645" alt="Captura de tela 2026-12-19 065532" src="https://github.com/user-attachments/assets/9fd346e3-d5f5-4aa5-a010-b0eb43f6a822" />
 
 
+## EPÍLOGO
 
+O  Guardsec é um ótimo assistente tanto para profissionais já consolidados no mercado, quanto para estudantes que estão entrnado agora na área.
+
+Está é a primeira versão, irei incrementá-lo cada vez mais.
+
+Acompanhe a evolução nos próximos repositórios.
 
 
